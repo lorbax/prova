@@ -1,5 +1,6 @@
 fn main() {
     println!("commit b");
     println!("Hello, world!");
-    println!("commit c");
+    println!("commit c variant");
+    println!("commit d variant^2");
 }
